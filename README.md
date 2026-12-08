@@ -2,7 +2,7 @@
 
 My Java fundamentals and Data Structures & Algorithms practice (LeetCode + GeeksforGeeks), written in Java, as part of my software engineering and AI/ML placement preparation.
 
-**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Day 1 done) · **Last updated:** 7 Dec 2026
+**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Day 2 in progress) · **Last updated:** 8 Dec 2026
 
 > **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java, in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
 
@@ -21,7 +21,8 @@ JAVA-AND-DSA-REVISION-/
 ├── 05-revision/             Revision files where I re-solve older concepts
 ├── 06-strings/              String methods, comparison, substring, StringBuilder, palindromes, compression
 ├── 07-dsa-reset-tuf/        DSA reset with the TUF sheet, one folder per day
-│   └── day-01-java-basics/  Data types, operators, strings, arrays, loops, try-catch, OOP basics
+│   ├── day-01-java-basics/  Data types, operators, strings, arrays, loops, try-catch, OOP basics
+│   └── day-02-logic-and-patterns/  Star & number patterns
 ├── leetcode/
 │   ├── arrays/
 │   ├── strings/
@@ -119,7 +120,7 @@ LeetCode files are named `LC<number>_<ProblemName>.java`, with the number padded
 | Day | Date | Target | Status |
 |---|---|---|---|
 | 01 | 7 Dec | Java language basics | ✅ Done |
-| 02 | 8 Dec | Logic building + 10 selected patterns | ⬜ |
+| 02 | 8 Dec | Logic building + 10 selected patterns | 🟡 In progress (Patterns 11, 13, 21 + logic building left) |
 | 03 | 9 Dec | Time complexity + Java Collections | ⬜ |
 | 04 | 10 Dec | Concept basics + 7 maths problems | ⬜ |
 | 05 | 11 Dec | 4 array + 3 hashing problems | ⬜ |
@@ -132,6 +133,12 @@ LeetCode files are named `LC<number>_<ProblemName>.java`, with the number padded
 | File | Topic |
 |---|---|
 | [Day01_JavaBasicsAndOOP.java](07-dsa-reset-tuf/day-01-java-basics/Day01_JavaBasicsAndOOP.java) | Data types with ranges, operators (pre/post increment, ternary), strings & immutability, type casting, `final`, 1D/2D arrays, if-else, largest of three, switch, loops, try-catch-finally; OOP: static vs instance methods, objects, methods, default & parameterized constructors, encapsulation, inheritance, polymorphism (overriding), abstraction |
+
+### Day 02 · Logic building & patterns
+
+| File | Topic |
+|---|---|
+| [Day02_Patterns.java](07-dsa-reset-tuf/day-02-logic-and-patterns/Day02_Patterns.java) | Patterns 1–9: square, right triangles (stars, column numbers, row numbers), inverted triangles, star pyramid, inverted pyramid (1-based + 0-based), diamond; each with output and row formulas |
 
 ---
 
@@ -235,7 +242,7 @@ LeetCode files are named `LC<number>_<ProblemName>.java`, with the number padded
 - [x] Basic sorting and binary search
 - [x] 2D arrays
 - [ ] Strings (in depth)
-- [ ] TUF foundation sprint (7–14 Dec 2026): Day 1 ✅ · Days 2–8 pending
+- [ ] TUF foundation sprint (7–14 Dec 2026): Day 1 ✅ · Day 2 🟡 · Days 3–8 pending
 - [ ] Recursion & backtracking
 - [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF Day 1)
 - [ ] Linked lists, stacks, queues (stack & queue done in C for college — Java pending)
