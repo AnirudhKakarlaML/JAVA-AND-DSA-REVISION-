@@ -1,5 +1,5 @@
 // TUF Foundation Sprint - Day 02: Logic building + Patterns
-// Run: java Day02_Patterns.java  (prints every pattern for n = 5)
+// Run: java Day02_Patterns.java  (prints every pattern for n = 5; pattern 12 for n = 4)
 //
 // HOW TO SOLVE ANY PATTERN (TUF method):
 //   1. Outer loop = number of ROWS (i)
@@ -191,6 +191,62 @@ class Solution {
         pattern8(n);
     }
 
+    // ---------- Pattern 12 (optional in the plan) - built in 3 steps ----------
+
+    // Step 1 - left half: same as pattern3
+    // 1
+    // 12
+    // 123
+    // 1234
+    public void pattern12LeftHalf(int n){
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= i ; j++){
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+
+    // Step 2 - right half: right-aligned, counting DOWN
+    //    1
+    //   21
+    //  321
+    // 4321
+    // Row i: (n - i) spaces, then i, i-1, ..., 1
+    public void pattern12RightHalf(int n){
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= n-i ; j++){
+                System.out.print(" ");
+            }
+            for(int k = i ; k >= 1 ; k--){
+                System.out.print(k);
+            }
+            System.out.println();
+        }
+    }
+
+    // Step 3 - Pattern 12: Number crown = left half + gap + right half (n = 4)
+    // 1      1
+    // 12    21
+    // 123  321
+    // 12344321
+    // Row i: 1..i, then (2n - 2i) spaces, then i..1
+    // (your version had 8 - 2*i hardcoded for n = 4 -> 2n - 2i works for any n)
+    public void pattern12(int n){
+        for(int i = 1 ; i <= n ; i++){
+            for(int j = 1 ; j <= i ; j++){
+                System.out.print(j);
+            }
+            for(int k = 1 ; k <= 2*n-2*i ; k++){
+                System.out.print(" ");
+            }
+            for(int l = i ; l >= 1 ; l--){
+                System.out.print(l);
+            }
+            System.out.println();
+        }
+    }
+
     public static void main(String[] args) {
         Solution sl = new Solution();
         int n = 5;
@@ -205,5 +261,8 @@ class Solution {
         System.out.println("\nPattern 8");         sl.pattern8(n);
         System.out.println("\nPattern 8 (0-based)"); sl.pattern8ZeroBased(n);
         System.out.println("\nPattern 9");         sl.pattern9(n);
+        System.out.println("\nPattern 12 - left half (n = 4)");  sl.pattern12LeftHalf(4);
+        System.out.println("\nPattern 12 - right half (n = 4)"); sl.pattern12RightHalf(4);
+        System.out.println("\nPattern 12 (n = 4)");               sl.pattern12(4);
     }
 }

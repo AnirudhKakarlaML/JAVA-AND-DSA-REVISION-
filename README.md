@@ -2,9 +2,9 @@
 
 My Java fundamentals and Data Structures & Algorithms practice (LeetCode + GeeksforGeeks), written in Java, as part of my software engineering and AI/ML placement preparation.
 
-**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Day 2 in progress) · **Last updated:** 8 Dec 2026
+**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Patterns, Basic Arrays in progress) · **Last updated:** 9 Dec 2026
 
-> **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java, in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
+> **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java (foundation plan in 10 days, 7–16 Dec 2026), in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
 
 > Main track is in Java. A separate [College Coursework · DSA in C](#college-coursework--dsa-in-c) section holds my university lab work — same concepts, different language, kept outside the main track.
 
@@ -20,9 +20,10 @@ JAVA-AND-DSA-REVISION-/
 ├── 04-2d-arrays/            Matrix input/output, spiral traversal, diagonal sum, row sums
 ├── 05-revision/             Revision files where I re-solve older concepts
 ├── 06-strings/              String methods, comparison, substring, StringBuilder, palindromes, compression
-├── 07-dsa-reset-tuf/        DSA reset with the TUF sheet, one folder per day
-│   ├── day-01-java-basics/  Data types, operators, strings, arrays, loops, try-catch, OOP basics
-│   └── day-02-logic-and-patterns/  Star & number patterns
+├── 07-dsa-reset-tuf/        DSA reset with the TUF sheet, one folder per topic
+│   ├── 01-java-basics/          Data types, operators, strings, arrays, loops, try-catch, OOP basics
+│   ├── 02-logic-and-patterns/   Star & number patterns
+│   └── 05-basic-arrays/         Basic array problems
 ├── leetcode/
 │   ├── arrays/
 │   ├── strings/
@@ -115,30 +116,36 @@ LeetCode files are named `LC<number>_<ProblemName>.java`, with the number padded
 
 ## 07 · DSA Reset · TUF Foundation Sprint
 
-8-day sprint (7–14 Dec 2026, 3 hrs/day) to restart after a 3-month gap.
+Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any order**. One folder per topic; folders are added as I start each topic.
 
-| Day | Date | Target | Status |
-|---|---|---|---|
-| 01 | 7 Dec | Java language basics | ✅ Done |
-| 02 | 8 Dec | Logic building + 10 selected patterns | 🟡 In progress (Patterns 11, 13, 21 + logic building left) |
-| 03 | 9 Dec | Time complexity + Java Collections | ⬜ |
-| 04 | 10 Dec | Concept basics + 7 maths problems | ⬜ |
-| 05 | 11 Dec | 4 array + 3 hashing problems | ⬜ |
-| 06 | 12 Dec | 7 string problems | ⬜ |
-| 07 | 13 Dec | Recursion theory + first 4 problems | ⬜ |
-| 08 | 14 Dec | Remaining recursion + revision + backlogs | ⬜ |
+| # | Topic | Required | Status | Finished |
+|---|---|---|---|---|
+| 01 | Java language basics + OOP | Learn Java | ✅ Done | 7 Dec |
+| 02 | Logic building + patterns | Logic (easy/medium) + Patterns 1, 2, 3, 4, 5, 7, 8, 11, 13, 21 | 🟡 Patterns 11, 13, 21 + logic building left | |
+| 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | ⬜ | |
+| 04 | Basic maths | 7 problems | ⬜ | |
+| 05 | Basic arrays | 4 problems | 🟡 1/4 | |
+| 06 | Basic hashing | 3 problems | ⬜ | |
+| 07 | Basic strings | 7 problems | ⬜ | |
+| 08 | Basic recursion | Theory + 7 problems | ⬜ | |
 
-### Day 01 · Java basics
-
-| File | Topic |
-|---|---|
-| [Day01_JavaBasicsAndOOP.java](07-dsa-reset-tuf/day-01-java-basics/Day01_JavaBasicsAndOOP.java) | Data types with ranges, operators (pre/post increment, ternary), strings & immutability, type casting, `final`, 1D/2D arrays, if-else, largest of three, switch, loops, try-catch-finally; OOP: static vs instance methods, objects, methods, default & parameterized constructors, encapsulation, inheritance, polymorphism (overriding), abstraction |
-
-### Day 02 · Logic building & patterns
+### 01 · Java basics
 
 | File | Topic |
 |---|---|
-| [Day02_Patterns.java](07-dsa-reset-tuf/day-02-logic-and-patterns/Day02_Patterns.java) | Patterns 1–9: square, right triangles (stars, column numbers, row numbers), inverted triangles, star pyramid, inverted pyramid (1-based + 0-based), diamond; each with output and row formulas |
+| [JavaBasicsAndOOP.java](07-dsa-reset-tuf/01-java-basics/JavaBasicsAndOOP.java) | Data types with ranges, operators (pre/post increment, ternary), strings & immutability, type casting, `final`, 1D/2D arrays, if-else, largest of three, switch, loops, try-catch-finally; OOP: static vs instance methods, objects, methods, default & parameterized constructors, encapsulation, inheritance, polymorphism (overriding), abstraction |
+
+### 02 · Logic building & patterns
+
+| File | Topic |
+|---|---|
+| [Patterns.java](07-dsa-reset-tuf/02-logic-and-patterns/Patterns.java) | Patterns 1–9 and 12: square, right triangles (stars, column numbers, row numbers), inverted triangles, star pyramid, inverted pyramid (1-based + 0-based), diamond, number crown (built from its two halves); each with output and row formulas |
+
+### 05 · Basic arrays
+
+| File | Topic |
+|---|---|
+| [BasicArrays.java](07-dsa-reset-tuf/05-basic-arrays/BasicArrays.java) | Sum of array elements (O(n) time, O(1) space) |
 
 ---
 
@@ -242,9 +249,9 @@ LeetCode files are named `LC<number>_<ProblemName>.java`, with the number padded
 - [x] Basic sorting and binary search
 - [x] 2D arrays
 - [ ] Strings (in depth)
-- [ ] TUF foundation sprint (7–14 Dec 2026): Day 1 ✅ · Day 2 🟡 · Days 3–8 pending
+- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns 🟡 · Basic arrays 🟡 · rest pending
 - [ ] Recursion & backtracking
-- [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF Day 1)
+- [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF reset)
 - [ ] Linked lists, stacks, queues (stack & queue done in C for college — Java pending)
 - [ ] Trees and graphs
 

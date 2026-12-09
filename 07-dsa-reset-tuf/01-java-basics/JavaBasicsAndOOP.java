@@ -1,3 +1,6 @@
+// TUF Foundation Sprint - Java language basics + OOP
+// Run: java JavaBasicsAndOOP.java  (runs the Abstraction example at the bottom; uncomment any block to try it)
+
 // public class TUF{
 //     public static void main(String[] args) {
 //         System.err.println("Hi");
@@ -475,7 +478,7 @@ class TUF {
 }*/
 
 //Abstraction
-// Main class kept FIRST so `java Day01_JavaBasicsAndOOP.java` can find main()
+// Main class kept FIRST so `java JavaBasicsAndOOP.java` can find main()
 class TUF{
     public static void main(String[] args) {
         // BankAccount b = new BankAccount(); -> ERROR: can't create an object of an abstract class
