@@ -23,6 +23,7 @@ JAVA-AND-DSA-REVISION-/
 ├── 07-dsa-reset-tuf/        DSA reset with the TUF sheet, one folder per topic
 │   ├── 01-java-basics/          Data types, operators, strings, arrays, loops, try-catch, OOP basics
 │   ├── 02-logic-and-patterns/   Star & number patterns
+│   ├── 03-time-complexity-and-collections/  Big-O notes, Java Collections
 │   └── 05-basic-arrays/         Basic array problems
 ├── leetcode/
 │   ├── arrays/
@@ -122,7 +123,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 |---|---|---|---|---|
 | 01 | Java language basics + OOP | Learn Java | ✅ Done | 7 Dec |
 | 02 | Logic building + patterns | Logic (easy/medium) + Patterns 1, 2, 3, 4, 5, 7, 8, 11, 13, 21 | ✅ Done | 9 Dec |
-| 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | ⬜ | |
+| 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | 🟡 Time complexity done, Collections left | |
 | 04 | Basic maths | 7 problems | ⬜ | |
 | 05 | Basic arrays | 4 problems | ✅ Done | 9 Dec |
 | 06 | Basic hashing | 3 problems | ⬜ | |
@@ -140,6 +141,13 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | File | Topic |
 |---|---|
 | [Patterns.java](07-dsa-reset-tuf/02-logic-and-patterns/Patterns.java) | Patterns 1–9 and 12: square, right triangles (stars, column numbers, row numbers), inverted triangles, star pyramid, inverted pyramid (1-based + 0-based), diamond, number crown (built from its two halves); each with output and row formulas |
+
+### 03 · Time complexity & Java Collections
+
+| File | Topic |
+|---|---|
+| [TimeComplexity.md](07-dsa-reset-tuf/03-time-complexity-and-collections/TimeComplexity.md) | Time ≠ time taken, counting operations, rules (worst case, drop constants & lower terms), Big-O / Θ / Ω, nested loops, n(n+1)/2, space complexity (auxiliary + input) |
+| [TimeComplexity_HandwrittenNotes.pdf](07-dsa-reset-tuf/03-time-complexity-and-collections/TimeComplexity_HandwrittenNotes.pdf) | My handwritten lecture notes |
 
 ### 05 · Basic arrays
 
@@ -249,7 +257,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 - [x] Basic sorting and binary search
 - [x] 2D arrays
 - [ ] Strings (in depth)
-- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns ✅ · Basic arrays ✅ · rest pending
+- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns ✅ · Basic arrays ✅ · Time complexity ✅ (Collections pending) · rest pending
 - [ ] Recursion & backtracking
 - [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF reset)
 - [ ] Linked lists, stacks, queues (stack & queue done in C for college — Java pending)
