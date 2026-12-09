@@ -2,7 +2,7 @@
 
 My Java fundamentals and Data Structures & Algorithms practice (LeetCode + GeeksforGeeks), written in Java, as part of my software engineering and AI/ML placement preparation.
 
-**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Patterns, Basic Arrays in progress) · **Last updated:** 9 Dec 2026
+**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Basic Arrays in progress) · **Last updated:** 9 Dec 2026
 
 > **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java (foundation plan in 10 days, 7–16 Dec 2026), in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
 
@@ -121,7 +121,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | # | Topic | Required | Status | Finished |
 |---|---|---|---|---|
 | 01 | Java language basics + OOP | Learn Java | ✅ Done | 7 Dec |
-| 02 | Logic building + patterns | Logic (easy/medium) + Patterns 1, 2, 3, 4, 5, 7, 8, 11, 13, 21 | 🟡 Patterns 11, 13, 21 + logic building left | |
+| 02 | Logic building + patterns | Logic (easy/medium) + Patterns 1, 2, 3, 4, 5, 7, 8, 11, 13, 21 | ✅ Done | 9 Dec |
 | 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | ⬜ | |
 | 04 | Basic maths | 7 problems | ⬜ | |
 | 05 | Basic arrays | 4 problems | 🟡 1/4 | |
@@ -249,7 +249,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 - [x] Basic sorting and binary search
 - [x] 2D arrays
 - [ ] Strings (in depth)
-- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns 🟡 · Basic arrays 🟡 · rest pending
+- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns ✅ · Basic arrays 🟡 · rest pending
 - [ ] Recursion & backtracking
 - [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF reset)
 - [ ] Linked lists, stacks, queues (stack & queue done in C for college — Java pending)
