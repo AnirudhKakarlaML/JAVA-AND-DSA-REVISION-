@@ -280,3 +280,5 @@ gcc college-dsa-in-c/Stack_Array.c -o stack && ./stack
 ---
 
 **Author:** Anirudh Kakarla
+
+_Last updated: 11 Dec 2026_
