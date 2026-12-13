@@ -2,7 +2,7 @@
 
 My Java fundamentals and Data Structures & Algorithms practice (LeetCode + GeeksforGeeks), written in Java, as part of my software engineering and AI/ML placement preparation.
 
-**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Java basics, patterns, basic arrays done) · **Last updated:** 9 Dec 2026
+**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Basic hashing in progress) · **Last updated:** 13 Dec 2026
 
 > **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java (foundation plan in 10 days, 7–16 Dec 2026), in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
 
@@ -24,7 +24,8 @@ JAVA-AND-DSA-REVISION-/
 │   ├── 01-java-basics/          Data types, operators, strings, arrays, loops, try-catch, OOP basics
 │   ├── 02-logic-and-patterns/   Star & number patterns
 │   ├── 03-time-complexity-and-collections/  Big-O notes, Java Collections
-│   └── 05-basic-arrays/         Basic array problems
+│   ├── 05-basic-arrays/         Basic array problems
+│   └── 06-basic-hashing/        Frequency counting with hashing
 ├── leetcode/
 │   ├── arrays/
 │   ├── strings/
@@ -126,7 +127,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | 🟡 Time complexity done, Collections left | |
 | 04 | Basic maths | 7 problems | ⬜ | |
 | 05 | Basic arrays | 4 problems | ✅ Done | 9 Dec |
-| 06 | Basic hashing | 3 problems | ⬜ | |
+| 06 | Basic hashing | 3 problems | 🟡 Concept started (brute force + array hashing) | |
 | 07 | Basic strings | 7 problems | ⬜ | |
 | 08 | Basic recursion | Theory + 7 problems | ⬜ | |
 
@@ -154,6 +155,12 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | File | Topic |
 |---|---|
 | [BasicArrays.java](07-dsa-reset-tuf/05-basic-arrays/BasicArrays.java) | Sum of array elements, count odd numbers, reverse an array in place (two pointers), check if array is sorted; all O(n) time, O(1) space |
+
+### 06 · Basic hashing
+
+| File | Topic |
+|---|---|
+| [Hashing.java](07-dsa-reset-tuf/06-basic-hashing/Hashing.java) | Frequency queries: brute force O(q·n) vs array hashing (pre-compute + fetch) O(n + q); limits of array hashing (negatives, huge values → HashMap) |
 
 ---
 
@@ -257,7 +264,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 - [x] Basic sorting and binary search
 - [x] 2D arrays
 - [ ] Strings (in depth)
-- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns ✅ · Basic arrays ✅ · Time complexity ✅ (Collections pending) · rest pending
+- [ ] TUF foundation plan (10 days, 7–16 Dec 2026): Java basics ✅ · Patterns ✅ · Basic arrays ✅ · Time complexity ✅ (Collections pending) · Basic hashing 🟡 · rest pending
 - [ ] Recursion & backtracking
 - [x] OOP basics: classes, constructors, inheritance, polymorphism, abstraction, encapsulation (TUF reset)
 - [ ] Linked lists, stacks, queues (stack & queue done in C for college — Java pending)
@@ -281,4 +288,4 @@ gcc college-dsa-in-c/Stack_Array.c -o stack && ./stack
 
 **Author:** Anirudh Kakarla
 
-_Last updated: 11 Dec 2026_
+_Last updated: 13 Dec 2026_
