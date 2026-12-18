@@ -2,7 +2,7 @@
 
 My Java fundamentals and Data Structures & Algorithms practice (LeetCode + GeeksforGeeks), written in Java, as part of my software engineering and AI/ML placement preparation.
 
-**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Basic hashing in progress) · **Last updated:** 13 Dec 2026
+**LeetCode problems solved here:** 51 (Arrays 29 · Strings 13 · Matrix 9) · **GeeksforGeeks:** 1 · **Current topic:** DSA reset — TUF foundation sprint (Basic hashing in progress) · **Last updated:** 18 Dec 2026
 
 > **DSA reset (from 7 Dec 2026):** after a ~3-month gap I'm resetting, not starting fresh — re-building from basics with the TUF sheet in Java (foundation plan in 10 days, 7–16 Dec 2026), in [`07-dsa-reset-tuf/`](#07--dsa-reset--tuf-foundation-sprint). Target: full DSA syllabus by Sept 2027.
 
@@ -127,7 +127,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | 03 | Time complexity + Java Collections | Theory; ArrayList, HashMap, HashSet, LinkedList, ArrayDeque, PriorityQueue, sorting | 🟡 Time complexity done, Collections left | |
 | 04 | Basic maths | 7 problems | ⬜ | |
 | 05 | Basic arrays | 4 problems | ✅ Done | 9 Dec |
-| 06 | Basic hashing | 3 problems | 🟡 Concept started (brute force + array hashing) | |
+| 06 | Basic hashing | 3 problems | 🟡 1/3 (Highest occurring element done) | |
 | 07 | Basic strings | 7 problems | ⬜ | |
 | 08 | Basic recursion | Theory + 7 problems | ⬜ | |
 
@@ -161,6 +161,7 @@ Foundation plan to restart after a 3-month gap: **10 days (7–16 Dec 2026), any
 | File | Topic |
 |---|---|
 | [Hashing.java](07-dsa-reset-tuf/06-basic-hashing/Hashing.java) | Frequency queries: brute force O(q·n) vs array hashing (pre-compute + fetch) O(n + q); limits of array hashing (negatives, huge values → HashMap) |
+| [CharHashingAndHashMap.java](07-dsa-reset-tuf/06-basic-hashing/CharHashingAndHashMap.java) | Character hashing (256 ASCII, a–z with `ch - 'a'`), frequency counting with `HashMap`, **Highest occurring element** (tie → smallest) |
 
 ---
 
@@ -288,4 +289,4 @@ gcc college-dsa-in-c/Stack_Array.c -o stack && ./stack
 
 **Author:** Anirudh Kakarla
 
-_Last updated: 13 Dec 2026_
+_Last updated: 18 Dec 2026_
