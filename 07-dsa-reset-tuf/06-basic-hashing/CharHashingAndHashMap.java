@@ -1,6 +1,6 @@
 // TUF Foundation Sprint - Basic hashing, part 2
 // Character hashing (256 and a-z), HashMap frequency counting,
-// and the first required problem: Highest occurring element.
+// and the required problems: Highest and Second highest occurring element.
 // Run: java CharHashingAndHashMap.java
 // (Number hashing with an int array is in Hashing.java)
 
@@ -92,6 +92,11 @@ class hash{
         System.out.println(sl.mostFrequentElement(new int[]{1, 2, 2, 3, 3, 3}));    // 3
         System.out.println(sl.mostFrequentElement(new int[]{4, 4, 5, 5, 6}));       // 4 (tie -> smallest)
         System.out.println(sl.mostFrequentElement(new int[]{-1000000000, 7, -1000000000})); // -1000000000 (HashMap handles negatives & huge values)
+
+        // Test: Second highest occurring element
+        System.out.println(sl.secondMostFrequentElement(new int[]{4, 4, 4, 7, 7, 2, 2, 9})); // 2 (7 and 2 both appear twice -> smallest)
+        System.out.println(sl.secondMostFrequentElement(new int[]{1, 2, 2, 3, 3, 3}));       // 2
+        System.out.println(sl.secondMostFrequentElement(new int[]{5, 5, 6, 6}));             // -1 (no second frequency)
     }
 }
 
@@ -127,5 +132,49 @@ class Solution {
         }
      }
      return maxnumber;
+    }
+
+    // Problem: Second Highest Occurring Element (TUF basic hashing - required)
+    // Return the element with the 2nd highest frequency; tie -> smallest; none -> -1.
+    // Your logic from s1.java, moved into a method so it can be submitted:
+    // 1) count with a HashMap  2) find maxFreq  3) find the biggest freq that is < maxFreq
+    // 4) among keys with that freq, return the smallest
+    // Time: O(n) | Space: O(n)
+    public int secondMostFrequentElement(int[] nums) {
+        HashMap<Integer , Integer>map = new HashMap<>();
+        for(int i = 0 ; i < nums.length ; i++){
+            if(map.containsKey(nums[i])){
+                map.put(nums[i] , map.get(nums[i])+1);
+            }
+            else{
+                map.put(nums[i] , 1);
+            }
+        }
+        int maxFreq = Integer.MIN_VALUE;
+        int secondMaxFreq = Integer.MIN_VALUE;
+        for(int value : map.values()){
+            if(value > maxFreq){
+                maxFreq = value;
+            }
+        }
+        for(int value : map.values()){
+            if(value < maxFreq && value > secondMaxFreq){ // strictly less than max -> a different frequency
+                secondMaxFreq = value;
+            }
+        }
+        // ADDED: if every element has the same frequency there is no "second" -> -1
+        // (before, min stayed Integer.MAX_VALUE in this case)
+        if(secondMaxFreq == Integer.MIN_VALUE){
+            return -1;
+        }
+        // Your version stored matching keys in an array and then took the min;
+        // tracking the min directly gives the same answer without the extra array
+        int min = Integer.MAX_VALUE;
+        for(int value : map.keySet()){
+            if(map.get(value) == secondMaxFreq){
+                min = Math.min(min, value);
+            }
+        }
+        return min;
     }
 }
